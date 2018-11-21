@@ -47,3 +47,5 @@ The support VIs have a new visual design that's a little easier on the eyes
 
 ## Acknowledgements
 - Special thanks to @mcduff14 and @drjdpowell for their performance improvement ideas and feedback on this thread https://github.com/JKISoftware/JKI-State-Machine/pull/3
+
+[Download JKI State Machine 2018 today!](https://resources.jki.net/state-machine)
