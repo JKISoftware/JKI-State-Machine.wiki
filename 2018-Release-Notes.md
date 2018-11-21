@@ -33,7 +33,7 @@ The support VIs have a new visual design that's a little easier on the eyes
 
 ## Performance Improvements
 - Major performance improvements to Support VIs ("Parse State Queue", "Add State(s) to Queue", and "Build State String with Arguments")
- - Parse State Queue is nearly 2x faster in basic testing. In cases where
+- Parse State Queue is nearly 2x faster in basic testing.
 - Support VIs are now configured for "Inline SubVIs into Calling VIs" and "Subroutine" priority to reduce memory footprint and execution time
 
 ### Some Details on Improvements
