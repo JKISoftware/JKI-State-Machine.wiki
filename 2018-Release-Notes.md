@@ -1,5 +1,7 @@
-# What's New in JKI State Machine 4.0
-JKI State Machine 4.0 adds significant performance improvements, an updated visual design, and some minor new feature additions to the JKI State Machine built-in states/frames.
+# What's New in JKI State Machine 2018
+JKI State Machine 2018 adds significant performance improvements, an updated visual design, some minor new feature additions to the JKI State Machine built-in states/frames, the JKI State Machine Explorer window, and a host of LabVIEW right-click menu editor extensions (see below).
+
+![JKI State Machine](https://user-images.githubusercontent.com/381432/48812124-bbf71c00-ece5-11e8-9528-dce7fb072d05.png)
 
 ## Editor Integration
 ### Explorer Window
