@@ -1,6 +1,23 @@
 # What's New in JKI State Machine 4.0
 JKI State Machine 4.0 adds significant performance improvements, an updated visual design, and some minor new feature additions to the JKI State Machine built-in states/frames.
 
+## Editor Integration
+### Explorer Window
+- Launch the JKI State Machine Explorer window by Ctrl+<Space> >> Ctrl+J (assuming you have a JKI State Machine on the block diagra)
+- Launch the JKI State Machine Explorer window by right-clicking on the JKI State Machine and choosing _JKI State Machine
+- Select an item in the tree to make that frame visible
+- Click back and forward to navigate the history
+- Drag and drop frames to reorganize the order
+- Right-click on items in the tree-view to rename, duplicate, delete, etc.
+- Right-click on a state string and choose Goto State Frame to jump to that frame of the JKI SM.
+- Right click on a state string or frame and choose Find Callers to find all callers of a state
+- Right-click on a bundle or unbundle by name and choose Find Data Accessors to find all accessors of the data. Explorer..._
+### Right-click directly on the JKI State Machine for Context Menu
+- Right-click on State Strings to Goto State, Find Callers, Explore States, etc.
+- Right-click on Unbundle By Name and Bundle By Name and choose Find Data Accessors to find Readers and Writers of cluster data
+- Add Dynamic Events
+- Much more.
+
 ## Cosmetic Improvements
 ### Support VIs and Palette icons
 The support VIs have a new visual design that's a little easier on the eyes
