@@ -45,6 +45,39 @@ The support VIs have a new visual design that's a little easier on the eyes
 - Replaced deprecated FP.Open property with FP.State
 - Added new arguments to "UI: Front Panel State" (Open, Standard, Close, Closed, Hidden, Hide, Maximize, Maximized, Minimize, Minimized)
 
+# JKI State Machine Editor (LabVIEW IDE Integration)
+
+## Quick Tutorial Video
+[![JKI State Machine Editor - Quick Tutorial](https://img.youtube.com/vi/5H0lrLXZoq8/0.jpg)](https://youtu.be/5H0lrLXZoq8 "JKI State Machine Editor - Quick Tutorial")
+
+## Usage
+
+### Key Features:
+
+**IMPORTANT: Right-click Menu Only Works for LabVIEW 2015 or newer, when the [Shortcut Menu Plugins](http://zone.ni.com/reference/en-XX/help/371361M-01/lvhowto/shortcutmenuplugins_intro/) feature was first introduced to LabVIEW.**
+
+* Select an item in the tree to make that frame visible in the Case/Event Structure of the JKI SM
+* Navigating the frames in the JKI State Machine will select that item in the Editor's tree view
+* Click the *Back* and *Forward* buttons to navigate the history (and *Clear History* button to clear)
+* Drag and drop frames in the tree to reorder them (drag a category devider to move the whole category)
+* Right-click on items in the tree-view to rename, duplicate, delete, etc.
+  * Note that **renaming a frame will rename all instances of it in the JKI State Machine**.
+* Right-click on a state string and choose Goto State Frame to jump to that frame of the JKI SM.
+* Navigate the JKI State Machine frames by right-clicking on a state string.
+![2017-05-05_18-13-05](https://cloud.githubusercontent.com/assets/381432/25768708/9db4b088-31be-11e7-8616-e2250ec3e8e4.png)
+* Right-click on Unbundle and Bundle by Name nodes and choose Find Data Accessors to show a dialog listing all frames that read or write to the cluster data element you right-clicked on.
+
+### Launching the JKI SM Editor UI
+
+#### Launch it via the right-click:
+
+1. Inside of a JKI State Machine, right-click on a State String, Case Structure, or Event Structure and select *JKI State Machine Editor...*
+
+#### Launch it via QuickDrop:
+
+1. Select a Case Structure or Event Structure
+2. Press Control+Space then Control+J
+
 ## Acknowledgements
 - Special thanks to @mcduff14 and @drjdpowell for their performance improvement ideas and feedback on this thread https://github.com/JKISoftware/JKI-State-Machine/pull/3
 
